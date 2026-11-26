@@ -1,0 +1,43 @@
+variable,descripcion,tipo,unidad,nulos,valores_distintos
+product_id,Identificador del producto en Shopify,int64,-,0,1698
+handle,Identificador en la URL de la ficha (scuffers.com/products/{handle}),str,-,0,1698
+titulo,Nombre del producto (espacios normalizados),object,-,0,1698
+modelo,Título sin palabras de color: agrupa los colores de un mismo modelo,str,-,0,1013
+product_type,Tipo original de la tienda (sin modificar),str,-,0,115
+publico,Línea de la tienda: Hombre / Mujer / Sin especificar,str,-,0,3
+categoria,"Categoría normalizada (15 + otros), con 11 correcciones manuales",str,-,0,16
+gama,Premium / Standard / Basic si el tipo lo indica,str,-,896,3
+es_pack,Pack de varias unidades (precio no comparable con prenda suelta),bool,-,0,2
+colaboracion,Producto de la colaboración GVS x Scuffers,bool,-,0,2
+corte,Oversized / ajustado / regular según etiquetas (solo ~16 %),str,-,1425,3
+color,Familia de color sacada del título,str,-,68,20
+tono,Claro / oscuro si el título lo indica,str,-,1464,2
+n_colores_modelo,Nº de colores distintos del mismo modelo,int64,colores,0,8
+precio,Precio de venta (igual en todas las tallas),float64,€,0,33
+fecha_publicacion,Fecha de publicación en la tienda (hora de Madrid),datetime64[us],fecha,0,1667
+anio,Año de publicación,int32,año,0,3
+mes,Mes de publicación,int32,1-12,0,12
+anio_mes,Año-mes de publicación,str,AAAA-MM,0,33
+dias_publicado,Días entre la publicación y la descarga (19/11/2026),int64,días,0,120
+temporada,"Temporada SS/FW + año (etiqueta; si falta, deducida de la fecha)",str,-,0,6
+temporada_origen,De dónde sale la temporada: etiqueta / fecha,str,-,0,2
+drop_num,Número de drop dentro de la temporada,Int64,nº,558,16
+drop,Código de drop: temporada + número (SS26-D07),str,-,558,51
+n_tallas,Nº de tallas (variantes) del producto,int64,tallas,0,9
+n_tallas_agotadas,Nº de tallas no disponibles,int64,tallas,0,10
+pct_agotado,Porcentaje de tallas agotadas,float64,%,0,25
+agotado_total,No queda ninguna talla disponible,bool,-,0,2
+rebajado_ss26,Estuvo rebajado en verano 2026 (vacío = publicado después),boolean,-,328,2
+rebaja_max_pct,Descuento máximo anunciado en esas rebajas,Int64,%,1137,3
+rebajado_2025,Etiqueta de rebajas 2025,bool,-,0,2
+outlet,Estuvo en el outlet,bool,-,0,2
+black_friday_24,Etiqueta de Black Friday 2024,bool,-,0,2
+last_units,Marcado por la tienda como últimas unidades,bool,-,0,2
+en_muestra_scraping,Está entre los 400 productos con ficha scrapeada,bool,-,0,2
+tiene_composicion,Tiene composición válida (suma 100 %),bool,-,0,2
+composicion_valida,La composición suma 100 % (vacío = sin dato),object,-,1309,2
+pct_algodon,Algodón en el tejido principal,float64,%,1309,17
+pct_natural,"Fibras naturales (algodón, lana, lino, cuero) en el tejido principal",float64,%,1309,23
+pct_sintetico,Fibras sintéticas en el tejido principal,float64,%,1309,24
+fibra_principal,Fibra con mayor porcentaje,str,-,1309,9
+n_imagenes,Nº de fotos de la ficha,int64,imágenes,0,18

@@ -1,0 +1,401 @@
+product_id,handle,composicion,composicion_valida,fibra_principal,pct_natural,pct_sintetico,pct_algodon,pct_poliester,pct_poliuretano,pct_acrilico,pct_otro_sintetico,pct_lana,pct_elastano,pct_poliamida,pct_viscosa,pct_metal,pct_cuero,pct_otros
+10153605398856,original-grey-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10316868190536,speck-grey-melange-knit,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10332938993992,rattler-brown-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118430916936,blur-grey-melange-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10282954162504,raw-ecru-sneaker,100% cotton canvas,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301895967048,second-ecru-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10313524117832,steel-green-knit-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10281155035464,deira-camo-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118431310152,knife-yellow-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10327455891784,lavender-grey-knit,"80% acrylic, 13% polyester, 7% pbt",True,acrilico,0.0,100.0,0.0,13.0,0.0,80.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10127971844424,raw-yellow-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10047251677512,new-city-yellow-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593069384,bellic-ecru-belt,100% microfiber,True,otro_sintetico,0.0,100.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998513992,brooks-navy-zipper-knit,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301807493448,raw-pop-green-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186016358728,scff-pink-knit-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260011778376,bromantical-pink-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10307703767368,jazmin-dark-red-jacket,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10327775641928,hp-navy-knit,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10363264631112,new-raw-green-puffer,"100% polyurethane, polyester",True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10314858037576,tane-ecru-pants,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10309768872264,avint-burgundy-gloves,"70% acrylic, 30% wool",True,acrilico,30.0,70.0,0.0,0.0,0.0,70.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000971592,cpol-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153607233864,romantico-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10332938699080,rattler-ecru-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998186312,palermo-grey-knit,"60% cotton, 40% acrylic",True,algodon,60.0,40.0,60.0,0.0,0.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10276184424776,ribs-grey-mellange-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453494088,carey-brown-duffle-bag,"90% polyurethane, 10% polyester lining",True,poliuretano,0.0,100.0,0.0,10.0,90.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153584099656,cake-blue-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453821768,blade-leopard-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067769688392,soul-terracota-skirt,"94% cotton, 6% elastane",True,algodon,94.0,6.0,94.0,0.0,0.0,0.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0
+10260012171592,sport-tech-red-tank-top,"78% polyamide, 22% elastane",True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,78.0,0.0,0.0,0.0,0.0
+10314854531400,new-laurent-grey-knit,"60% acrylic, 30% nylon, 10% wool",True,acrilico,10.0,90.0,0.0,0.0,0.0,60.0,0.0,10.0,0.0,30.0,0.0,0.0,0.0,0.0
+10232769216840,monogram-black-wallet,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186016391496,nautica-black-pinstripe-jacket,"69% polyester, 29% viscose, 2% spandex",True,poliester,0.0,71.0,0.0,69.0,0.0,0.0,0.0,0.0,2.0,0.0,29.0,0.0,0.0,0.0
+10281119547720,eyelet-light-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10102999449928,quartz-ag-necklace,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10086593659208,rising-navy-football-t-shirt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10364210118984,rattler-ecru-duffle-bag,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103021601096,donguan-navy-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10102999875912,satin-burgundy-underwear-boxer,"97% polyester, 3% elastane",True,poliester,0.0,100.0,0.0,97.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10315830427976,metal-pink-knit,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454018376,leo-black-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067769786696,archive-green-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291651019080,chamise-checkered-navy-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798753608,scff-burgundy-sandals,100% suede leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+10315833999688,weeb-blue-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10315592106312,globe-grey-melange-sweatpants-1,"79% cotton, 16% polyester, 5% elastane",True,algodon,79.0,21.0,79.0,16.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10103021240648,athletic-navy-shorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291652821320,delorette-grey-knit-zipper,"61% polyester, 25% acrylic, 12% wool, 2% elastane",True,poliester,12.0,88.0,0.0,61.0,0.0,25.0,0.0,12.0,2.0,0.0,0.0,0.0,0.0,0.0
+10069596438856,scff-black-white-underwear-pack,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10067769950536,beacon-pink-knit-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220180898120,flag-camo-belt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10331138818376,speck-dark-scarf,,,,,,,,,,,,,,,,,
+10273709326664,worldwide-grey-melange-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086594380104,tech-ecru-jorts,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10291622248776,fourfive-purple-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153607102792,romantico-black-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10285481820488,hood-pink-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10102999613768,jonesy-yellow-belt,"50% suede leather, 50% microfiber",True,otro_sintetico,50.0,50.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0
+10291947241800,balotelli-red-zipper,"70% cotton, 30% polyester",True,algodon,70.0,30.0,70.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118432358728,under-green-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232766923080,lili-dark-shirt,"65% cotton, 31% nylon, 4% elastane",True,algodon,65.0,35.0,65.0,0.0,0.0,0.0,0.0,0.0,4.0,31.0,0.0,0.0,0.0,0.0
+10187000152392,bandit-ecru-double-belt,"50% suede leather, 50% polyurethane",True,poliuretano,50.0,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0
+10296640667976,brown-underwear-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10259296026952,essence-green-pants,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301813489992,raw-block-navy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998382920,original-black-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9655560405320,mask-yellow-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10094521418056,love-and-heat-black-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153605955912,jonesy-leopard-football-t-shirt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606414664,pirate-navy-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10273657389384,stanley-green-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10196026130760,raw-light-blue-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10281564012872,marco-polo-white-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453756232,letter-brown-polo,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10285075202376,balotelli-black-zipper,"70% cotton, 30% polyester",True,algodon,70.0,30.0,70.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291947209032,champagne-silver-skirt,"79% cotton, 3% elastane",False,algodon,79.0,3.0,79.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10118432031048,plata-navy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10313522446664,social-navy-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103020323144,cinthia-blue-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10271558304072,leo-light-blue-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593724744,no-gym-black-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798032712,flag-green-belt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10327455957320,lavender-yellow-knit,"80% acrylic, 13% polyester, 7% pbt",True,acrilico,0.0,100.0,0.0,13.0,0.0,80.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593560904,trunk-dark-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593233224,bellic-green-cap,,,,,,,,,,,,,,,,,
+10232767217992,alana-black-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153605562696,selena-brown-top,"97% cotton, 3% elastane",True,algodon,97.0,3.0,97.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10273657291080,cuir-black-zipper,"54% polyester, 41% cotton, 9% polyurethane",False,poliester,41.0,63.0,41.0,54.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10315821613384,artisan-green-windbreaker,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10273656930632,essence-black-windbreaker,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10281292104008,taxidermy-brown-leopard-windbreaker,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10275436724552,chance-navy-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10135412965704,lizzie-ecru-camo-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10285476905288,hood-green-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798458696,lara-skirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118476202312,summer-orange-dress,"94% polyester, 6% elastane",True,poliester,0.0,100.0,0.0,94.0,0.0,0.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0
+10153584263496,back-ibiza-leopard-hoodie,,,,,,,,,,,,,,,,,
+10280177533256,ruth-brown-belt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606873416,condal-light-blue-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103000105288,satin-pink-underwear-boxer,"97% polyester, 3% elastane",True,poliester,0.0,100.0,0.0,97.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10313525494088,twofabric-dark-puffer,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10187000185160,bandit-cow-brown-wallet,"90% cow hair top grain, 10% polyester lining",True,cuero,90.0,10.0,0.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,90.0,0.0
+10086594052424,effortless-green-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10047269601608,london-keychain,,,,,,,,,,,,,,,,,
+10103000334664,hole-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232766693704,aby-grey-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798786376,scff-pink-sandals,100% suede leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+10285329809736,sweet-white-underwear-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10047251448136,ops-burgundy-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454346056,lukas-light-denim-blue-shorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998251848,avint-brown-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798589768,naif-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454444360,roster-brown-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291704267080,check-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10287422013768,lacasa-grey-melange-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10313512255816,new-ambar-dark-jacket,"65% cotton, 30% polyester, 5% polyurethane",True,algodon,65.0,35.0,65.0,30.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067769819464,archive-yellow-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291704693064,new-monogram-black-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260014235976,gvs-dark-swimpants,"92% polyester, 8% nylon",True,poliester,0.0,100.0,0.0,92.0,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0
+10285330661704,sweet-pink-underwear-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10285458817352,romantico-grey-knit-zipper,"48% polyester, 30% wool, 20% nylon, 2% spandex",True,poliester,30.0,70.0,0.0,48.0,0.0,0.0,0.0,30.0,2.0,20.0,0.0,0.0,0.0,0.0
+10275436626248,chance-camo-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998022472,palermo-brown-beanie,"60% polyester, 38% cotton, 2% elastane",True,poliester,38.0,62.0,38.0,60.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+10118453461320,yitu-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118430785864,blur-dark-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118431637832,lay-butter-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453920072,sole-ecru-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10206021091656,original-red-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10270922408264,sport-gvs-navy-short,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153604972872,selena-brown-mini-shorts,"97% cotton, 3% elastane",True,algodon,97.0,3.0,97.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10232767119688,lili-yellow-shirt,"65% cotton, 31% nylon, 4% elastane",True,algodon,65.0,35.0,65.0,0.0,0.0,0.0,0.0,0.0,4.0,31.0,0.0,0.0,0.0,0.0
+10276184621384,polar-brown-scarf,,,,,,,,,,,,,,,,,
+10086593855816,jimmy-red-pants,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10047269732680,99-green-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10301744480584,casie-dark-fleece-jacket,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798294856,city-pink-camo-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000119624,bandit-cow-brown-double-belt,"50% suede leather, 50% polyurethane",True,poliuretano,50.0,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0
+10291786940744,sweet-pink-underwear-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10186016457032,scff-camo-knit-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260010598728,gvs-tech-black-hoodie,"80% cotton, 12% polyester, 8% elastane",True,algodon,80.0,20.0,80.0,12.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,0.0
+10186016489800,bimbobox-ecru-jacket,"93% polyester, 7% elastane",True,poliester,0.0,100.0,0.0,93.0,0.0,0.0,0.0,0.0,7.0,0.0,0.0,0.0,0.0,0.0
+10270892196168,peach-red-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10094514372936,obviously-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103021961544,marlon-camo-tank-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10287364178248,deira-camo-sweatpants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000840520,strass-brown-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10206037377352,original-navy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10363264663880,new-raw-black-puffer,"100% polyurethane, polyester",True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291946717512,social-ag-necklace,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10327455367496,deira-camo-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260010172744,gvs-navy-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10094514307400,bellic-pink-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086592971080,canvas-green-duffle-bag,"70% fabric, 20% polyurethane, 10% polyester lining",True,otros,0.0,30.0,0.0,10.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,70.0
+10067769622856,spider-blue-tank-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10156475253064,wicker-ecru-mule,100% polypropylene,True,otro_sintetico,0.0,100.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10287366242632,balotelli-red-sweatpants,"70% cotton, 30% polyester",True,algodon,70.0,30.0,70.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220139807048,climax-pink-camo-knit,"54% polyester, 20% nylon, 20% acrylic, 6% wool",True,poliester,6.0,94.0,0.0,54.0,0.0,20.0,0.0,6.0,0.0,20.0,0.0,0.0,0.0,0.0
+10220154782024,night-army-camo-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103000662344,barcelona-navy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232766234952,sour-green-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000316232,sea-ag-bracelet,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10300753903944,casona-pink-beanie,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10186998317384,mourice-light-grey-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10364200976712,sour-dark-pants,"71% cotton, 18% polyester, 11% viscose",True,algodon,71.0,18.0,71.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0
+10313506324808,nelia-dark-bag,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086594150728,original-grey-melange-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103000760648,barcelona-pink-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153605136712,caracola-necklace,,,,,,,,,,,,,,,,,
+10086593167688,bellic-green-belt,100% microfiber,True,otro_sintetico,0.0,100.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10047251546440,ops-blue-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086594543944,ribstop-camo-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220166185288,cross-dark-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10315833213256,twofabric-white-puffer,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10068464107848,worldwide-green-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10364214051144,rattler-ecru-wallet,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086594576712,ribstop-ecru-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187001069896,marti-yellow-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10307703832904,metal-green-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000906056,strass-dark-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10327455727944,nebulous-green-bag,100% cotton canvas,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9485814038856,mask-red-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606119752,eggplant-green-shorts,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103001317704,barcelona-ecru-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798327624,city-grey-melange-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453985608,basic-brief-white-grey-melange-boxers,,,,,,,,,,,,,,,,,
+10270923260232,waxed-dark-denim-work-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10315829346632,metal-navy-knit,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000021320,monogram-dark-green-duffle-bag,100% polyvinyl chloride,True,otro_sintetico,0.0,100.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000283464,palermo-au-necklace,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10260013482312,gvs-brown-sandals,100% suede leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+10153607397704,siren-brown-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291704299848,check-ecru-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10218429776200,carpet-green-longsleeve,"51% polyester, 49% cotton",True,poliester,49.0,51.0,49.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10364182200648,stone-orange-puffer,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153604874568,flower-navy-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454116680,miriam-green-top,"97% cotton, 3% elastane",True,algodon,97.0,3.0,97.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10291704922440,night-black-wallet,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10302387224904,casona-burgundy-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10287372009800,not-double-star-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10302386995528,track-grey-melange-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118431768904,lay-green-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10102970515784,lawsuit-dark-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301807526216,raw-pop-brown-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220156223816,iconic-pink-and-brown-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10094521516360,palm-tree-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000250696,palermo-ag-necklace,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10296639193416,brown-underwear-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10294320857416,carrera-white-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232764760392,alana-blue-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998415688,original-pink-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10315820958024,artisan-ecru-windbreaker,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453526856,carey-turquoise-duffle-bag,"90% polyurethane, 10% polyester lining",True,poliuretano,0.0,100.0,0.0,10.0,90.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453428552,last-lap-burgundy-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10135412801864,lizzie-black-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118432522568,under-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153607004488,condal-white-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10276182589768,monogram-grey-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10291704791368,monogram-burgundy-suede-duffle-bag,100% suede leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+10118454051144,leo-light-grey-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606807880,barcelona-white-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220156748104,gvs-red-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000709448,bentley-green-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232768168264,alana-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301872472392,anne-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453657928,lock-burgundy-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10313524019528,steel-brown-knit-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118430556488,basic-white-and-grey-melange-t-shirt-pack,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291652428104,delorette-brown-knit-zipper,"61% polyester, 25% acrylic, 12% wool, 2% elastane",True,poliester,12.0,88.0,0.0,61.0,0.0,25.0,0.0,12.0,2.0,0.0,0.0,0.0,0.0,0.0
+10364181938504,stone-dark-puffer,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118430196040,cala-blue-football-t-shirt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454149448,ventus-camo-shorts,"94% cotton, 6% elastane",True,algodon,94.0,6.0,94.0,0.0,0.0,0.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0
+10067821035848,posser-brown-swimpants,,,,,,,,,,,,,,,,,
+10103001186632,barcelona-dark-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10287371682120,not-double-leopard-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000414536,marlon-ag-ring,100% pewter Silver plated 10 microns,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10285457506632,romantico-ecru-knit-zipper,"48% polyester, 30% wool, 20% nylon, 2% spandex",True,poliester,30.0,70.0,0.0,48.0,0.0,0.0,0.0,30.0,2.0,20.0,0.0,0.0,0.0,0.0
+10118430392648,cala-pink-football-t-shirt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291703841096,tap-pink-knit,"52% nylon, 28% acrylic, 15% wool, 5% alpaca",True,poliamida,20.0,80.0,0.0,0.0,0.0,28.0,0.0,20.0,0.0,52.0,0.0,0.0,0.0,0.0
+10187000676680,palermo-pink-longsleeve,"60% polyester, 38% cotton, 2% elastane",True,poliester,38.0,62.0,38.0,60.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+10302387454280,casona-dark-turquoise-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593921352,jimmy-camo-pants,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10153605202248,grey-underwear-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10315595514184,globe-black-sweatpants-1,"79% cotton, 16% polyester, 5% elastane",True,algodon,79.0,21.0,79.0,16.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10086593331528,navas-yellow-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10047269798216,99-pink-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10067769753928,flame-ecru-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10094521647432,log-in-yellow-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220156617032,peach-ag-necklace,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10271558369608,leo-purple-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10271558336840,leo-light-pink-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798065480,blur-blue-swimpants,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301872341320,anne-green-pants,,,,,,,,,,,,,,,,,
+10232767316296,bani-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220157010248,iconic-blue-and-brown-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260014039368,gvs-burgundy-swimpants,"92% polyester, 8% nylon",True,poliester,0.0,100.0,0.0,92.0,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0
+10276182425928,monogram-black-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10363031847240,icecream-brown-longsleeve,"97% cotton, 3% elastane",True,algodon,97.0,3.0,97.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+10103000990024,marlon-yellow-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232766169416,sour-dark-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291703972168,tech-brown-fur-zip,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593298760,kaya-bikini,"85% polyester, 15% elastane",True,poliester,0.0,100.0,0.0,85.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0,0.0
+10307704193352,metal-light-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118432653640,emma-brown-top,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10276182098248,monogram-black-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10102999220552,marlon-camo-beige-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260004471112,peach-blue-underwear,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103000269128,hole-black-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798196552,posser-dark-swimpants,,,,,,,,,,,,,,,,,
+10086593364296,navas-blue-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291704136008,shanghai-light-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153607332168,siren-blue-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291946684744,social-ag-ring,100% pewter Silver plated 10 microns,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10067769885000,beacon-light-grey-knit-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10276182458696,monogram-grey-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10118453723464,letter-blue-polo,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10313525526856,twofabric-ecru-puffer,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10067798524232,spider-ecru-tank-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260010336584,gvs-black-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10287428665672,lacasa-navy-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086594216264,samanta-brown-skirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593593672,rising-ecru-football-t-shirt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232764891464,sleepy-hollow-leopard-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118431179080,knife-pink-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10047269699912,london-green-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10153605300552,grey-underwear-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10086594117960,original-black-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103022125384,chief-dark-blue-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453559624,lock-dark-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10310000574792,formula-dark-camo-longsleeve,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10260010860872,bromance-dark-tank-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10294369517896,joe-green-jacket,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10313866150216,woody-navy-essential-windbreaker,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10047251775816,rose-washed-blue-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232769446216,mini-brown-sweatshirt,"75% cotton, 24 polyester, 1% elastane",False,algodon,75.0,1.0,75.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+10047251579208,new-city-camo-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118429901128,nacar-white-t-shirt,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10206028038472,bandit-ecru-brown-underwear-pack,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000643912,palermo-brown-longsleeve,"60% polyester, 38% cotton, 2% elastane",True,poliester,38.0,62.0,38.0,60.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+10094521614664,honey-black-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10259316375880,essence-black-pants,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10311998210376,llover-butter-underwear-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10301807624520,club-leopard-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232764793160,sleepy-hollow-turquoise-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301897572680,second-burgundy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593036616,canvas-navy-duffle-bag,"70% fabric, 20% polyurethane, 10% polyester lining",True,otros,0.0,30.0,0.0,10.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,70.0
+10153606218056,eggplant-navy-shorts,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998153544,mourice-navy-jacket,"85% cotton, 15% polyester",True,algodon,85.0,15.0,85.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118431539528,last-night-black-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10220147933512,climax-orange-knit,"54% polyester, 20% nylon, 20% acrylic, 6% wool",True,poliester,6.0,94.0,0.0,54.0,0.0,20.0,0.0,6.0,0.0,20.0,0.0,0.0,0.0,0.0
+10285449019720,monogram-black-grey-shorties,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10067798098248,blur-pink-swimpants,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10281561424200,marco-polo-black-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10292895252808,speck-dark-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10094521680200,overheated-navy-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798360392,marlen-ecru-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260012532040,gvs-white-longsleeve,"95% cotton, %5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10291571786056,carrera-blue-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187001037128,new-capri-green-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10068464042312,worldwide-ecru-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103021044040,ade-brown-dress,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301813522760,raw-block-burgundy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998284616,bentley-navy-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10274309538120,cookie-brown-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10327455695176,nebulous-dusty-green-gloves,100% leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+10332908585288,rattler-brown-gloves,100% leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+9573455069512,no-burgundy-camo-cap,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10273221181768,sport-gvs-brown-jacket-1,"93% polyester, 7% elastane",True,poliester,0.0,100.0,0.0,93.0,0.0,0.0,0.0,0.0,7.0,0.0,0.0,0.0,0.0,0.0
+10273656897864,essence-green-windbreaker,,,,,,,,,,,,,,,,,
+10103001481544,play-ecru-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103021764936,donguan-blue-checkered-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10270921359688,sport-tech-green-tank-top,"78% polyamide, 22% elastane",True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,78.0,0.0,0.0,0.0,0.0
+10294715482440,raw-pop-grey-melange-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186016424264,nautica-grey-pinstripe-jacket,"69% polyester, 29% viscose, 2% spandex",True,poliester,0.0,71.0,0.0,69.0,0.0,0.0,0.0,0.0,2.0,0.0,29.0,0.0,0.0,0.0
+10118453887304,sole-blue-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998219080,palermo-brown-knit,"60% cotton, 40% acrylic",True,algodon,60.0,40.0,60.0,0.0,0.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998612296,raw-butter-hoodie,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232766431560,jonesy-dark-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10293837889864,nova-ecru-knit,"60% cotton, 40% acrylic",True,algodon,60.0,40.0,60.0,0.0,0.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10294306406728,joe-navy-jacket,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10086593495368,oliver-white-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301873783112,nancy-dust-green-bag,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606316360,pirate-ecru-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798688072,simon-black-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454214984,interlock-white-and-grey-melange-fitted-t-shirt-pack,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186998579528,furby-camo-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086594478408,tech-burgundy-jorts,100% nylon,True,poliamida,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+10271558533448,club-light-blue-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10260013384008,treck-beige-pants,"70% cotton, 30% nylon",True,algodon,70.0,30.0,70.0,0.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0.0,0.0
+10067798655304,maison-grey-jorts,"50% cotton, 50% polyester",True,algodon,50.0,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000381768,love-ag-ring,100% pewter Silver plated 10 microns,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+10186998448456,brooks-grey-zipper-knit,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103000564040,lawsuit-dark-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10273717649736,avint-burgundy-balaclava,"70% acrylic, 30% wool",True,acrilico,30.0,70.0,0.0,0.0,0.0,70.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291786973512,sweet-white-underwear-panty,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10285546602824,social-camo-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10293661598024,nelia-dark-jacket,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10086593462600,lucky-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10280354251080,oil-yellow-mini-shorts,"65% cotton, 30% polyester, 5% polyurethane",True,algodon,65.0,35.0,65.0,30.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067798425928,london-black-shorts,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454378824,roster-black-jorts,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606611272,withlove-red-mesh-shorts,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10206031118664,basic-white-pink-shorties,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10274309505352,pixel-camo-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000742216,bentley-navy-longsleeve,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10028335890760,club-yellow-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10301872406856,nancy-dust-pink-bag,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10364213428552,rattler-brown-wallet,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153605857608,cake-blue-sweatpants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153605661000,two-brown-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10292894662984,sour-black-belt,100% polyurethane,True,poliuretano,0.0,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10218689265992,waxed-ecru-work-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10186997989704,palermo-pink-beanie,"60% polyester, 38% cotton, 2% elastane",True,poliester,38.0,62.0,38.0,60.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+10103001088328,marlon-camo-football-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000807752,dye-tech-grey-melange-sweatshirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232767185224,andy-green-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10067769721160,flame-navy-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10187000480072,bently-navy-shirt,"65% cotton, 31% nylon, 4% elastane",True,algodon,65.0,35.0,65.0,0.0,0.0,0.0,0.0,0.0,4.0,31.0,0.0,0.0,0.0,0.0
+10364187705672,sassy-brown-zipper-knit,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232764727624,alana-black-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10287370502472,balotelli-green-zipper,"70% cotton, 30% polyester",True,algodon,70.0,30.0,70.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10291704889672,monogram-ecru-suede-duffle-bag,100% suede leather,True,cuero,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+10094514340168,bellic-camo-t-shirt,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10028335792456,club-blue-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10119458423112,nacar-white-jorts,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10276181901640,monogram-black-grey-underwear-pack,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10287366078792,manny-green-pants,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103020880200,studded-white-tank-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10271026250056,kimi-grey-knit,100% acrylic,True,acrilico,0.0,100.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153606676808,barcelona-navy-polo,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9294141587784,mask-light-grey-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10103020683592,studded-black-tank-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10291703775560,carrera-brown-jacket,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10153605759304,two-white-top,"95% cotton, 5% elastane",True,algodon,95.0,5.0,95.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0
+10313526116680,weeb-turquoise-zipper,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118454182216,ventus-pink-shorts,"94% cotton, 6% elastane",True,algodon,94.0,6.0,94.0,0.0,0.0,0.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0
+10232766529864,jonesy-red-top,100% cotton,True,algodon,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10118453690696,nacar-pink-jorts,100% polyester,True,poliester,0.0,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10232768397640,elen-ag-bracelet,100% brass,True,metal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0

@@ -1,8 +1,8 @@
 requests
-python-dotenv
+curl_cffi
+beautifulsoup4
 pandas
 numpy
 matplotlib
 seaborn
-beautifulsoup4
-curl_cffi
+ipykernel
